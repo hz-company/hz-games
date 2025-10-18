@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ألعاب HZ</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom, #7ec8ff, #e0f2ff);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #1a1a1a;
+      font-size: 2.5em;
+      margin-bottom: 40px;
+      text-align: center;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+    }
+
+    .game-section {
+      background: white;
+      width: 100%;
+      max-width: 400px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      margin-bottom: 30px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 30px 20px;
+      transition: transform 0.2s;
+    }
+
+    .game-section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+    }
+
+    .game-section h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #2b8a3e;
+    }
+
+    .game-button {
+      background: #2b8a3e;
+      color: white;
+      border: none;
+      padding: 15px 35px;
+      font-size: 18px;
+      font-weight: bold;
+      border-radius: 12px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .game-button:hover {
+      background: #37b54a;
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 500px) {
+      .game-section h2 {
+        font-size: 1.5em;
+      }
+      .game-button {
+        padding: 12px 25px;
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>ألعاب HZ</h1>
+
+  <!-- Flappy Section -->
+  <div class="game-section">
+    <h2>HZ Flappy</h2>
+    <a class="game-button" href="https://hz-company.github.io/hz-flappy-game/" target="_blank">
+      العب الآن
+    </a>
+  </div>
+
+  <!-- Maze Section -->
+  <div class="game-section">
+    <h2>HZ Maze</h2>
+    <a class="game-button" href="https://hz-company.github.io/hz-maze-run/" target="_blank">
+      العب الآن
+    </a>
+  </div>
+
+</body>
+</html>
